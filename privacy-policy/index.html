@@ -139,37 +139,43 @@
         <hr class="divider">
 
         <h2>2. What Data We Collect</h2>
-        <p>Cats Countdown is designed with privacy in mind. <strong>We do not collect, store or process any personal data on our servers.</strong></p>
-        <p>The only data the app stores is:</p>
+        <p>Cats Countdown is designed with privacy in mind. The app has no accounts, we don't run any servers that store your data, and <strong>we never ask for your name, email address or other contact details to use the app.</strong></p>
+        <p>The app stores this data on your device:</p>
         <ul>
-            <li><strong>Countdown events you create</strong> — stored locally on your device only</li>
-            <li><strong>App preferences and settings</strong> — stored locally on your device only</li>
+            <li><strong>Countdown events you create</strong> — including titles, dates and notes</li>
+            <li><strong>App preferences and settings</strong> — including the email address of your Google account if you turn on Google Drive backup, so the app can show which account is connected</li>
         </ul>
+        <p>We don't receive any of that. The app does send usage data and crash reports, which don't include your name or email address, to the services described in section 7.</p>
 
         <hr class="divider">
 
-        <h2>3. Google Drive Backup (Optional)</h2>
-        <p>If you choose to use the optional cloud backup feature, your countdown data is backed up to <strong>your personal Google Drive account</strong>. This means:</p>
+        <h2>3. Backups (Optional)</h2>
+        <p>You can choose to back up your countdowns to <strong>your own Google Drive</strong> or, on iPhone, <strong>your own iCloud</strong>. This means:</p>
         <ul>
-            <li>Your data is stored in your own Google account, not on our servers</li>
-            <li>We never have access to your Google account or its contents</li>
-            <li>This feature is entirely optional — the app works fully without it</li>
-            <li>Google's own Privacy Policy governs how your data is handled within Google Drive: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+            <li>Your countdowns, and the name of the device that backed them up, are stored in your own Google or Apple account, not on our servers</li>
+            <li>On Google Drive, the app can only use its own private backup folder. It can't see your other files</li>
+            <li>We can't see your account or your backup</li>
+            <li>Backup is entirely optional — the app works fully without it</li>
+            <li>Google's and Apple's own privacy policies cover how they handle your data: <a href="https://policies.google.com/privacy">Google</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a></li>
         </ul>
+        <p>Separately, your phone's own backup (Google backup on Android or iCloud Backup on iPhone) may include the app's data if you have it turned on. You control that in your phone's settings.</p>
 
         <hr class="divider">
 
         <h2>4. In-App Purchases</h2>
-        <p>The app may offer optional in-app purchases via <strong>Google Play Billing</strong>. We do not collect or store any payment information. All transactions are handled entirely by Google Play. Google's Privacy Policy applies to all payment processing.</p>
+        <p>The app offers optional in-app purchases through <strong>Google Play</strong> on Android and the <strong>App Store</strong> on iPhone. Google or Apple handles the whole payment under its own privacy policy, and we never receive your payment details. The app checks with the store whether you've bought Premium, and our analytics record that a purchase was made, including the product and price.</p>
 
         <hr class="divider">
 
         <h2>5. Permissions</h2>
-        <p>The app requests the following device permissions:</p>
+        <p>The app uses the following device permissions:</p>
         <ul>
-            <li><strong>Internet</strong> — used for in-app usage analytics and the optional Google Drive backup feature</li>
+            <li><strong>Internet</strong> — used for analytics, crash reports, purchases and optional backup</li>
             <li><strong>Notifications</strong> — to send countdown reminders you have set up</li>
-            <li><strong>Schedule Exact Alarm</strong> — to deliver reminders at the precise time you requested</li>
+            <li><strong>Schedule Exact Alarm</strong> (Android) — to deliver reminders at the precise time you requested</li>
+            <li><strong>Run at startup</strong> (Android) — to set your reminders again after your phone restarts</li>
+            <li><strong>Vibration</strong> (Android) — for Steve's purr</li>
+            <li><strong>Advertising ID</strong> (Android) — included by Firebase Analytics, see section 7. The app shows no ads</li>
         </ul>
 
         <hr class="divider">
@@ -177,26 +183,32 @@
         <h2>6. Third-Party Services</h2>
         <p>The app and website use the following third-party services:</p>
         <ul>
-            <li><strong>Google Play Billing</strong> — for in-app purchases</li>
-            <li><strong>Google Drive API</strong> — for optional cloud backup</li>
-            <li><strong>Google Play Services</strong> — for authentication with Google Drive backup</li>
-            <li><strong>Google Analytics</strong> — for anonymised website usage analytics</li>
-            <li><strong>Firebase Analytics</strong> — for anonymised in-app usage analytics</li>
-            <li><strong>PostHog</strong> — for anonymised in-app usage analytics</li>
+            <li><strong>Google Play and Google Play Billing</strong> — for in-app purchases, app updates and ratings on Android</li>
+            <li><strong>Apple App Store</strong> — for in-app purchases and ratings on iPhone</li>
+            <li><strong>Google Drive and Google Sign-In</strong> — for optional backup</li>
+            <li><strong>Apple iCloud</strong> — for optional backup on iPhone</li>
+            <li><strong>Firebase Analytics</strong> — for in-app usage analytics</li>
+            <li><strong>PostHog</strong> — for in-app usage analytics</li>
+            <li><strong>Firebase Crashlytics</strong> — for crash and error reports</li>
+            <li><strong>Google Forms</strong> — for optional feedback, see section 8</li>
+            <li><strong>Google Analytics</strong> — for website usage analytics</li>
             <li><strong>Usercentrics</strong> — for cookie and consent management on our website</li>
         </ul>
         <p>These services have their own privacy policies which we encourage you to review.</p>
 
         <hr class="divider">
 
-        <h2>7. Analytics</h2>
-        <p>We use the following analytics services to collect anonymised usage data to help us understand how the app and website are used and improve the experience:</p>
+        <h2>7. Analytics and Crash Reports</h2>
+        <p>We use the following services to understand how the app and website are used, fix problems and improve the experience:</p>
         <ul>
-            <li><strong>Firebase Analytics</strong> — collects anonymised in-app usage data, including device information, app usage patterns, and in-app events</li>
-            <li><strong>PostHog</strong> — collects anonymised in-app usage data, including device information, approximate location (such as country), app usage patterns, and in-app events. It uses a random ID that isn't linked to your name, email or any account, and the data is stored in the EU. We don't send it your countdown titles or notes</li>
-            <li><strong>Google Analytics</strong> — collects anonymised website usage data, including pages visited and general device information</li>
+            <li><strong>Firebase Analytics</strong> (Google) — collects in-app usage data, including device information, approximate location (such as country), app usage patterns, purchases and in-app events. It uses a random ID for each installation and, on Android, may also collect your device's advertising ID</li>
+            <li><strong>PostHog</strong> — collects in-app usage data, including device information, approximate location (such as country), app usage patterns and in-app events. It uses a random ID, and the data is stored in the EU</li>
+            <li><strong>Firebase Crashlytics</strong> (Google) — collects crash and error reports, including what went wrong, your device model, operating system and app version, and a random ID for each installation</li>
+            <li><strong>Google Analytics</strong> — collects website usage data, including pages visited and general device information</li>
         </ul>
-        <p>No personally identifiable information is collected by any of these services. On our website, analytics only activates after you have given consent via our cookie banner. For more information, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://posthog.com/privacy">PostHog's Privacy Policy</a>.</p>
+        <p>We don't send your name, email address, countdown titles or notes to these services, and we don't use this data for advertising or sell it. Google may process data outside the UK, including in the United States, with the safeguards described in its privacy policy.</p>
+        <p>On Android, you can delete your advertising ID in your phone's settings, usually under Privacy, then Ads.</p>
+        <p>On our website, analytics only activates after you have given consent via our cookie banner. For more information, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://posthog.com/privacy">PostHog's Privacy Policy</a>.</p>
 
         <hr class="divider">
 
@@ -207,17 +219,26 @@
         <hr class="divider">
 
         <h2>9. Children's Privacy</h2>
-        <p>Cats Countdown does not knowingly collect any data from children under the age of 13. The app contains no advertising and does not collect personal information.</p>
+        <p>Cats Countdown is not directed at children under the age of 13, and we do not knowingly collect personal information from them. The app contains no advertising. If you believe a child has given us personal information, please email <a href="mailto:support@catscountdown.com">support@catscountdown.com</a> and we will delete it.</p>
 
         <hr class="divider">
 
         <h2>10. Your Rights (UK GDPR)</h2>
-        <p>As a UK-based service, we comply with the UK General Data Protection Regulation (UK GDPR). Since we do not collect personal data, there is typically no data for us to provide, correct or delete. However, if you have any concerns, please contact us at <a href="mailto:support@catscountdown.com">support@catscountdown.com</a>.</p>
+        <p>Under the UK General Data Protection Regulation (UK GDPR), you can ask for a copy of your personal data, ask us to correct or delete it, and object to or restrict how we use it. Your countdowns and settings are on your device or in your own account, so you already control those.</p>
+        <p>Our analytics and crash data isn't linked to your name or email address, so we usually can't tell which records are yours. If you contact us, we'll do what we can to help.</p>
+        <p>To make a request or raise a concern, email <a href="mailto:support@catscountdown.com">support@catscountdown.com</a>. You can also complain to the UK Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
 
         <hr class="divider">
 
         <h2>11. Data Retention</h2>
-        <p>All data created in the app (your countdown events and settings) is stored locally on your device. You can delete this data at any time by uninstalling the app. If you use Google Drive backup, you can delete your backup data directly from your Google Drive.</p>
+        <ul>
+            <li><strong>Countdowns and settings</strong> — kept on your device until you delete them or uninstall the app</li>
+            <li><strong>Backups</strong> — kept in your own Google Drive or iCloud until you delete them there</li>
+            <li><strong>Firebase Analytics and Google Analytics</strong> — user-level data is kept for up to 14 months</li>
+            <li><strong>PostHog</strong> — events are kept for up to 24 months</li>
+            <li><strong>Firebase Crashlytics</strong> — crash reports are kept for 90 days</li>
+            <li><strong>Feedback</strong> — kept for up to 24 months, see section 8</li>
+        </ul>
 
         <hr class="divider">
 
